@@ -1,0 +1,6 @@
+@ShiftSwap.Api_HostAddress = http://localhost:5063
+
+GET {{ShiftSwap.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
